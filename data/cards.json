@@ -1,0 +1,442 @@
+[
+ {
+  "id": "fool",
+  "num": "0",
+  "name": "The Fool",
+  "sign": "☼",
+  "upright": {
+   "today": "You will begin something with no plan and tremendous confidence.",
+   "love": "They seem nice. So did the cliff.",
+   "career": "Volunteer for nothing. You will anyway.",
+   "money": "A free trial is preparing to charge you.",
+   "warning": "Gravity remains undefeated."
+  },
+  "reversed": {
+   "today": "You hesitate. For once, excellent work.",
+   "love": "Your red-flag detector works. You muted it.",
+   "career": "Reply all is not a personality.",
+   "money": "Close the shopping tab. Slowly.",
+   "warning": "Overthinking is still not a skill."
+  }
+ },
+ {
+  "id": "lovers",
+  "num": "VI",
+  "name": "The Lovers",
+  "sign": "♥",
+  "upright": {
+   "today": "A choice arrives. Both options have opinions.",
+   "love": "Mutual affection detected. How suspicious.",
+   "career": "A partnership works if someone reads the brief.",
+   "money": "Splitting the bill reveals true character.",
+   "warning": "Matching tattoos can wait."
+  },
+  "reversed": {
+   "today": "You and your judgement are on a break.",
+   "love": "A 2 a.m. “u up” is not a prophecy.",
+   "career": "Your teammate has also done nothing.",
+   "money": "Stop buying things to be perceived.",
+   "warning": "Do not check who viewed your story."
+  }
+ },
+ {
+  "id": "tower",
+  "num": "XVI",
+  "name": "The Tower",
+  "sign": "♜",
+  "upright": {
+   "today": "Something collapses. Hopefully only your schedule.",
+   "love": "A truth emerges, wearing steel boots.",
+   "career": "The “quick change” is neither.",
+   "money": "An invoice rises from the grave.",
+   "warning": "Save the file. Now."
+  },
+  "reversed": {
+   "today": "Disaster has been postponed, not cancelled.",
+   "love": "You can avoid the talk. It can wait outside.",
+   "career": "The duct tape is holding, bravely.",
+   "money": "Your budget is a work of fiction.",
+   "warning": "That noise is probably fine. Probably."
+  }
+ },
+ {
+  "id": "moon",
+  "num": "XVIII",
+  "name": "The Moon",
+  "sign": "☾",
+  "upright": {
+   "today": "Nothing is as it seems, including your “five minutes”.",
+   "love": "You have built a novel from one emoji.",
+   "career": "The meeting has a hidden meeting.",
+   "money": "Mystery subscription. Spooky.",
+   "warning": "Do not answer the second knock."
+  },
+  "reversed": {
+   "today": "The fog lifts. Sadly, you can now see it.",
+   "love": "They are not mysterious. They are busy.",
+   "career": "A secret comes out: nobody knows either.",
+   "money": "You find money, then remember you owe it.",
+   "warning": "Clarity has no undo button."
+  }
+ },
+ {
+  "id": "death",
+  "num": "XIII",
+  "name": "Death",
+  "sign": "☠",
+  "upright": {
+   "today": "An era ends. Your phone battery agrees.",
+   "love": "Bury the situationship. Deeply.",
+   "career": "A new chapter, with the same printer.",
+   "money": "Say goodbye to a beloved twenty.",
+   "warning": "Nobody is literally dying. Calm down."
+  },
+  "reversed": {
+   "today": "You cling to the past like it owes you rent.",
+   "love": "The ex is not a limited edition.",
+   "career": "That dead project just twitched.",
+   "money": "Cancel the gym you visit spiritually.",
+   "warning": "Some doors are closed for hygiene."
+  }
+ },
+ {
+  "id": "sun",
+  "num": "XIX",
+  "name": "The Sun",
+  "sign": "☀",
+  "upright": {
+   "today": "A good day. We have reported it to the authorities.",
+   "love": "Someone likes you. No obvious catch.",
+   "career": "You are praised. Act as if this is normal.",
+   "money": "Things look up. Do not celebrate by spending it all.",
+   "warning": "Joy may cause side effects."
+  },
+  "reversed": {
+   "today": "Sunny, with scattered nonsense.",
+   "love": "Affection is delayed due to poor texting.",
+   "career": "Your brilliance is buffering.",
+   "money": "Rich in experiences. Unfortunately.",
+   "warning": "Smiling through it is visible."
+  }
+ },
+ {
+  "id": "magician",
+  "num": "I",
+  "name": "The Magician",
+  "sign": "✦",
+  "upright": {
+   "today": "You have every tool. Alarming.",
+   "love": "Charm is high. Check the receipts.",
+   "career": "Your bluff earns a promotion.",
+   "money": "You can make money vanish.",
+   "warning": "Do not explain crypto at dinner."
+  },
+  "reversed": {
+   "today": "The trick is visible from here.",
+   "love": "They rehearsed that compliment.",
+   "career": "Your slides are mostly smoke.",
+   "money": "The bargain is the illusion.",
+   "warning": "Read before clicking."
+  }
+ },
+ {
+  "id": "priestess",
+  "num": "II",
+  "name": "The High Priestess",
+  "sign": "◐",
+  "upright": {
+   "today": "You already know. Annoying, isn't it?",
+   "love": "Their silence is an answer.",
+   "career": "Say nothing and look expensive.",
+   "money": "A hidden fee reveals itself.",
+   "warning": "Trust the bad feeling."
+  },
+  "reversed": {
+   "today": "Your intuition is just caffeine.",
+   "love": "Stop decoding punctuation.",
+   "career": "A secret leaks via calendar.",
+   "money": "You ignored the fine print.",
+   "warning": "Not every hunch needs a speech."
+  }
+ },
+ {
+  "id": "empress",
+  "num": "III",
+  "name": "The Empress",
+  "sign": "❀",
+  "upright": {
+   "today": "Demand snacks and softness.",
+   "love": "You are adored. Act natural.",
+   "career": "An idea finally grows legs.",
+   "money": "Treat yourself, within reason.",
+   "warning": "The plant also needs water."
+  },
+  "reversed": {
+   "today": "You are running on crumbs.",
+   "love": "Mothering them is not flirting.",
+   "career": "Creativity left no forwarding address.",
+   "money": "Comfort shopping has a sequel.",
+   "warning": "Go to bed."
+  }
+ },
+ {
+  "id": "emperor",
+  "num": "IV",
+  "name": "The Emperor",
+  "sign": "♚",
+  "upright": {
+   "today": "You are briefly in charge. Terrifying.",
+   "love": "Plans are attractive. Make one.",
+   "career": "Somebody must own the spreadsheet.",
+   "money": "Discipline pays, tediously.",
+   "warning": "A chair is not a throne."
+  },
+  "reversed": {
+   "today": "Control has left the group chat.",
+   "love": "Winning the argument loses the date.",
+   "career": "Your boss is a loud hat.",
+   "money": "Your system is a pile.",
+   "warning": "Unclench."
+  }
+ },
+ {
+  "id": "hierophant",
+  "num": "V",
+  "name": "The Hierophant",
+  "sign": "⚷",
+  "upright": {
+   "today": "Follow one rule, for novelty.",
+   "love": "Someone mentions their parents.",
+   "career": "Ask the person who has done it.",
+   "money": "Boring advice wins again.",
+   "warning": "Terms and conditions are watching."
+  },
+  "reversed": {
+   "today": "Rebel, but charge your phone.",
+   "love": "Your type is a tradition. Break it.",
+   "career": "The handbook is fan fiction.",
+   "money": "The guru wants a fee.",
+   "warning": "Do not start a cult before lunch."
+  }
+ },
+ {
+  "id": "chariot",
+  "num": "VII",
+  "name": "The Chariot",
+  "sign": "➶",
+  "upright": {
+   "today": "Full speed. Direction optional.",
+   "love": "You may actually make the first move.",
+   "career": "Momentum beats the committee.",
+   "money": "A goal is within reach.",
+   "warning": "Signal before swerving."
+  },
+  "reversed": {
+   "today": "You are steering with vibes.",
+   "love": "Chasing is just unpaid cardio.",
+   "career": "Busy and moving are different.",
+   "money": "Impulse has your card.",
+   "warning": "Park it."
+  }
+ },
+ {
+  "id": "strength",
+  "num": "VIII",
+  "name": "Strength",
+  "sign": "∞",
+  "upright": {
+   "today": "You will not bite anyone. Heroic.",
+   "love": "Gentle honesty works, disgustingly.",
+   "career": "You survive the feedback.",
+   "money": "You resist one purchase.",
+   "warning": "Patience has a battery level."
+  },
+  "reversed": {
+   "today": "Your inner lion wants a nap.",
+   "love": "Do not tame a red flag.",
+   "career": "Confidence is on annual leave.",
+   "money": "Willpower closed at nine.",
+   "warning": "Eat before replying."
+  }
+ },
+ {
+  "id": "hermit",
+  "num": "IX",
+  "name": "The Hermit",
+  "sign": "♁",
+  "upright": {
+   "today": "Cancel plans with dignity.",
+   "love": "Date yourself. Low drama.",
+   "career": "Solo work goes suspiciously well.",
+   "money": "Staying in is profitable.",
+   "warning": "Return at least one text."
+  },
+  "reversed": {
+   "today": "The cave has developed mould.",
+   "love": "Nobody can find you to love you.",
+   "career": "Ask for help, mortal.",
+   "money": "Delivery fees ate your solitude.",
+   "warning": "Open a window."
+  }
+ },
+ {
+  "id": "wheel",
+  "num": "X",
+  "name": "Wheel of Fortune",
+  "sign": "☸",
+  "upright": {
+   "today": "Luck turns up without calling.",
+   "love": "Timing is finally not hostile.",
+   "career": "An odd opening appears.",
+   "money": "A small win. Do not get ideas.",
+   "warning": "What goes up is taking notes."
+  },
+  "reversed": {
+   "today": "Same nonsense, new day.",
+   "love": "Your pattern has a loyalty card.",
+   "career": "The reorganisation reorganises.",
+   "money": "Luck is not a budget.",
+   "warning": "Step off the hamster wheel."
+  }
+ },
+ {
+  "id": "justice",
+  "num": "XI",
+  "name": "Justice",
+  "sign": "⚖",
+  "upright": {
+   "today": "Consequences arrive on time.",
+   "love": "Fairness: you text first too.",
+   "career": "Your receipts save you.",
+   "money": "The maths is correct, sadly.",
+   "warning": "Screenshots are forever."
+  },
+  "reversed": {
+   "today": "Life is unfair, and punctual.",
+   "love": "You are keeping score badly.",
+   "career": "Credit goes to Kevin.",
+   "money": "A refund is lost in limbo.",
+   "warning": "Do not appoint yourself judge."
+  }
+ },
+ {
+  "id": "hanged",
+  "num": "XII",
+  "name": "The Hanged Man",
+  "sign": "⊥",
+  "upright": {
+   "today": "Waiting is the activity.",
+   "love": "Try seeing it their way. Briefly.",
+   "career": "Your request is pending eternally.",
+   "money": "Delay the purchase.",
+   "warning": "Blood is rushing to your opinions."
+  },
+  "reversed": {
+   "today": "You may get down now.",
+   "love": "Martyrdom is not a love language.",
+   "career": "Stalling has been noticed.",
+   "money": "Sunk costs remain sunk.",
+   "warning": "Make the call."
+  }
+ },
+ {
+  "id": "temperance",
+  "num": "XIV",
+  "name": "Temperance",
+  "sign": "⚱",
+  "upright": {
+   "today": "Moderation. Yes, we are shocked too.",
+   "love": "Slow and steady, not slow and vague.",
+   "career": "A truce holds until Friday.",
+   "money": "Balanced books, rare sighting.",
+   "warning": "Water counts as a drink."
+  },
+  "reversed": {
+   "today": "Everything in excess, including you.",
+   "love": "The energy is wildly uneven.",
+   "career": "Two deadlines enter.",
+   "money": "Payday burns bright and short.",
+   "warning": "Halve it."
+  }
+ },
+ {
+  "id": "devil",
+  "num": "XV",
+  "name": "The Devil",
+  "sign": "⛧",
+  "upright": {
+   "today": "Your worst habit sends its regards.",
+   "love": "Great chemistry, terrible person.",
+   "career": "The golden handcuffs fit.",
+   "money": "One click buys regret.",
+   "warning": "Do not sign in red."
+  },
+  "reversed": {
+   "today": "You spot the trap. Growth.",
+   "love": "Block, delete, hydrate.",
+   "career": "You can leave on time.",
+   "money": "A debt loosens its grip.",
+   "warning": "Relapse into nonsense is possible."
+  }
+ },
+ {
+  "id": "star",
+  "num": "XVII",
+  "name": "The Star",
+  "sign": "★",
+  "upright": {
+   "today": "Hope, against all evidence.",
+   "love": "Someone kind is not a trick.",
+   "career": "Your work gets seen.",
+   "money": "Slow recovery, no fireworks.",
+   "warning": "Wishes are processed in order."
+  },
+  "reversed": {
+   "today": "Your optimism needs charging.",
+   "love": "You want a fantasy with wifi.",
+   "career": "Inspiration is out for delivery.",
+   "money": "The windfall is a voucher.",
+   "warning": "Look up from the phone."
+  }
+ },
+ {
+  "id": "judgement",
+  "num": "XX",
+  "name": "Judgement",
+  "sign": "♪",
+  "upright": {
+   "today": "A past choice requests a meeting.",
+   "love": "An ex rises. Do not applaud.",
+   "career": "Your review arrives with trumpets.",
+   "money": "Check the old account.",
+   "warning": "Answer the calling, not spam."
+  },
+  "reversed": {
+   "today": "You are your own worst jury.",
+   "love": "Closure will not come by DM.",
+   "career": "You dodge the obvious calling.",
+   "money": "Denial accrues interest.",
+   "warning": "Stop rereading 2022."
+  }
+ },
+ {
+  "id": "world",
+  "num": "XXI",
+  "name": "The World",
+  "sign": "◎",
+  "upright": {
+   "today": "You finish something. Frame it.",
+   "love": "Contentment. How unsettling.",
+   "career": "The project actually ships.",
+   "money": "The goal is paid off.",
+   "warning": "A sequel has been announced."
+  },
+  "reversed": {
+   "today": "Ninety-nine percent, forever.",
+   "love": "Closure is buffering.",
+   "career": "Send the last email.",
+   "money": "Almost rich, spiritually.",
+   "warning": "Finish before starting seven things."
+  }
+ }
+]
